@@ -1,0 +1,21 @@
+Resumen del domingo 📊 2 de 6
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, aunque nos vaya mal.
+
+✅ 49ers 20, Seahawks 17 (San Francisco 60%). Nueve capturas a Darnold.
+✅ Cruz Azul avanza, global 6-2 (Cruz Azul 99.8%). Empate 2-2 en casa.
+❌ Patriots 35, Chargers 10 (Los Ángeles 58%). DeVito jugó como titular.
+❌ Chivas avanza, global 5-3 (Pachuca 53%). Remontada 4-1 en el Akron.
+❌ Arsenal 2, Man City 2 (Arsenal 47%). Arsenal generó 1.90 goles esperados contra 0.84.
+❌ Dortmund 1, Leverkusen 2 (Dortmund 49%). Primera derrota del líder.
+
+• Aciertos: 2 de 6 (esperábamos 3.7). Así o peor pasa 15 de cada 100 días.
+• Error en los partidos de sí o no (Brier): 0.195, cerca de lo esperado (0.183).
+• Jueves a domingo: 8 de 18 (esperábamos 11.2), p = 0.08. Indicio a vigilar, no prueba.
+
+¿DeVito es la excepción o subestimamos a los mariscales suplentes? 👇
+
+Probabilidades fijadas antes de los partidos. Método en el último slide. Datos: nflverse. Resultados: ESPN, NBC Sports, Bundesliga.com, SI, Claro Sports, La Razón.
+Análisis independiente, no afiliado a ninguna liga ni a los equipos. No es recomendación de apuesta.
+
+#NFL #Patriots #49ers #PremierLeague #Arsenal #Bundesliga #LigaMX #Chivas #CruzAzul #DatosDeportivos #Estadística #xGol
