@@ -1,0 +1,19 @@
+Resumen del jueves 📊 1 de 3
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos.
+
+✅ Cavaliers 116, Bulls 104 (Cleveland 60%)
+❌ Chiefs 17, Rams 10 (Rams 51%)
+❌ Monterrey 0, Chivas 0 (Monterrey 39%)
+
+• Cleveland ganó por 12 sin Mobley: Chicago perdió el balón 20 veces y el último cuarto fue 21-9.
+• Kansas City ganó en Los Ángeles sin que capturaran a Mahomes. Con nuestro modelo, ganar por 7 o más pasaba 29 de cada 100 veces. Y el 2 dic fijamos: si ganaba el jueves, se lleva el Oeste 76 de cada 100.
+• 0-0 en el BBVA: Chivas pasa de 68 a 76 de cada 100 para avanzar.
+• Esperábamos 1.5 aciertos; 1 o menos pasa 1 de cada 2 noches. Error de la noche (Brier): 0.19; una moneda da 0.25. Lunes a jueves: 5 de 10, justo lo esperado (5.3).
+
+¿Chivas cierra la serie en el Akron o Rayados le da la vuelta? 👇
+
+Probabilidades fijadas antes de cada partido. Método en el último slide. Datos: nflverse. Resultados y estadísticas: ESPN, therams.com, AP/CBS Chicago, El Financiero, 24 Horas.
+Análisis independiente, no afiliado a la NFL, la NBA, la Liga MX ni a los equipos. No es recomendación de apuesta.
+
+#NFL #NBA #LigaMX #Chiefs #Cavaliers #Chivas #Rayados #DatosDeportivos #Estadística #xGol
