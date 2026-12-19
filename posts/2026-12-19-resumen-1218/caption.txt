@@ -1,0 +1,29 @@
+Resumen del viernes 📊 6 de 12
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos. Y esta vez perdimos.
+
+✅ Celtics 144, Jazz 129 (Boston 85%)
+✅ Heat 117, Clippers 106 (Miami 71%)
+✅ Suns 119, Bucks 113 (Phoenix 69%)
+✅ Rockets 131, Grizzlies 104 (Houston 59%)
+✅ Pistons 118, Cavaliers 109 (Detroit 57%)
+✅ Raptors 115, Warriors 112 (Toronto 54%)
+❌ Bulls 111, Spurs 107 (San Antonio 80%)
+❌ Wizards 108, Knicks 105 (Nueva York 72%)
+❌ Kings 123, Pelicans 112 (Nueva Orleans 71%)
+❌ Hornets 121, Thunder 109 (Oklahoma City 56%)
+❌ Lakers 131, Timberwolves 116 (Minnesota 52%)
+❌ Magic 101, Nets 97 (Brooklyn 51%)
+
+• Esperábamos 7.8 aciertos; fueron 6. Una noche así (6 o menos) pasa 21 de cada 100 veces.
+• Error de la noche: 0.272 (una moneda da 0.25).
+• Se cortó la racha: cuando dimos 70% o más fuimos 2 de 5. Desde el 30 de noviembre: 15 de 18, con 13.8 esperados.
+• Total NBA desde el 30 de noviembre: 44 de 74, con 45.3 esperados. Calibración sin desvío (p = 0.91).
+• 45 de Suggs (su récord), 42 de Dončić y los últimos 10 puntos de Chicago, todos de Norman Powell.
+
+¿Fue mala suerte o nuestro modelo debe darle más peso a las bajas? 👇
+
+Probabilidades fijadas el 18 de diciembre, antes de los partidos. Método en la última lámina. Datos: Reuters, Respect My Region.
+Análisis independiente, no afiliado a la NBA ni a los equipos. No es recomendación de apuesta.
+
+#NBA #DatosDeportivos #Estadística #xGol
