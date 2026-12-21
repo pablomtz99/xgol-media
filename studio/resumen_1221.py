@@ -33,7 +33,7 @@ def R():
                         (True, "Celtics 118 · Pistons 115", "Boston 73%"),
                         (True, "Arsenal 3 · Man United 2", "Arsenal 71%"),
                         (True, "Deportivo 0 · Real Madrid 3", "Madrid 65%")]),
-               Stats([("0:45", "faltaba en el touchdown de Denver", AMBER),
+               Stats([("0:45", "reloj en el TD de Denver", AMBER),
                       ("14 de 16", "puntos finales de Boston, de Tatum", ACC),
                       ("2", "goles de Mbappé en Riazor", ACC)])],
               takeaway="Detroit era un volado (51%): cuenta, pero no presume nada.",
