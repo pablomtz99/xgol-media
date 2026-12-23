@@ -1,0 +1,19 @@
+Resumen del martes 📊 0 de 2
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos. Y esta vez perdimos los dos.
+
+❌ Pistons 127, Thunder 117 (Oklahoma City 59%)
+❌ Mavericks 128, Warriors 118 (Golden State 59%)
+
+• Esperábamos 1.18 aciertos. Una noche con 0 de 2 pasaba 17 de cada 100 veces (1 de cada 6).
+• Error del día: 0.348 (una moneda da 0.25). Mala noche, y lo decimos.
+• Lo que no vimos: Golden State jugó sin Curry ni Green. Con esas bajas, nuestro modelo habría dicho 42%, no 59%.
+• Flagg anotó 29 para Dallas; Podziemski 29 y 11 asistencias en la derrota. Gilgeous-Alexander metió 31 y no alcanzó.
+• NBA desde el 30 de noviembre: 46 de 79, con 48.3 esperados. Calibración sin desvío (p = 0.77).
+
+¿Cuánto vale Curry: más que jugar en casa? 👇
+
+Probabilidades fijadas el 21 y 22 de diciembre, antes de los partidos. Método en la última lámina. Datos: NBA.com, SportBusy, FantasyTeamAdvice, Covers.
+Análisis independiente, no afiliado a la NBA ni a los equipos. No es recomendación de apuesta.
+
+#NBA #DatosDeportivos #xGol
