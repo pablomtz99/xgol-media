@@ -1,0 +1,24 @@
+Resumen del miércoles 📊 6 de 7
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos.
+
+✅ Hawks 129, Pistons 102 (Atlanta 58%)
+✅ Thunder 108, Pelicans 98 (Oklahoma City 52%)
+✅ Mavericks 117, Kings 111 (Dallas 51%)
+✅ Clippers 114, Warriors 109 (Clippers 73%)
+✅ Timberwolves 104, Bucks 96 (Minnesota 75%)
+✅ Spurs 94, Nets 90 (San Antonio 72%)
+❌ Nuggets 132, Lakers 110 (Lakers 63%)
+
+• Esperábamos 4.4 aciertos. 6 o más pasa 1 de cada 5 noches: buena noche, sin exagerar.
+• Error del día: 0.18 (una moneda da 0.25).
+• Honestidad: acertamos con los Clippers suponiendo que Curry y Green no jugaban. Jugaron (Curry, 32 puntos). Con ellos, nuestro modelo daba 58%.
+• Murray metió 39 con 8 de 12 de tres; Flagg 39 y 15 asistencias en Sacramento.
+• NBA desde el 30 de noviembre: 52 de 86, con 52.7 esperados. Calibración sin desvío (p = 0.72).
+
+¿Quién fue el mejor del miércoles: Flagg o Murray? 👇
+
+Probabilidades fijadas el 22 y 23 de diciembre, antes de los partidos. Método en la última lámina. Datos: ESPN, NBA.com, NerdSports, AP.
+Análisis independiente, no afiliado a la NBA ni a los equipos. No es recomendación de apuesta.
+
+#NBA #DatosDeportivos #xGol
