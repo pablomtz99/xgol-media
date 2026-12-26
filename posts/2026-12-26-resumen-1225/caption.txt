@@ -1,0 +1,22 @@
+Resumen de Navidad 📊 4 de 6
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos.
+
+✅ Spurs 93, Knicks 91 (San Antonio 56%)
+✅ Celtics 131, Heat 85 (Boston 71%)
+❌ 76ers 126, Lakers 104 (Lakers 72%)
+❌ Thunder 114, Timberwolves 107 (Minnesota 61%)
+✅ Nuggets 116, Warriors 108 (Denver 65%)
+✅ Bears 21, Packers 19 (Chicago 56%)
+
+• Esperábamos 3.8 aciertos; fueron 4. Error de la noche: 0.247 (una moneda da 0.25). Noche difícil.
+• Las dos fallas tienen algo en común: faltó la figura. Dončić no jugó (le dimos 50% de jugar; aun sin él, el modelo decía 60%) y Minnesota jugó sin Edwards.
+• Que ganaran los cinco favoritos de NBA tenía 11%. Ganaron tres, el resultado más probable (34%).
+• Temporada NBA: 55 de 91 (esperados 56) y bien calibrados (p = 0.82). NFL 2026, siempre con datos previos: 128 de 194.
+
+¿Cuál fue la sorpresa más grande de Navidad? 👇
+
+Probabilidades fijadas el 24 de diciembre, antes de los partidos. Método en la última lámina. Datos: ESPN, AP, NBC Sports, nflverse (CC-BY 4.0).
+Análisis independiente, no afiliado a la NBA, la NFL ni a los equipos. No es recomendación de apuesta.
+
+#NBA #NFL #DatosDeportivos #xGol
