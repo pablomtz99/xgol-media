@@ -1,0 +1,20 @@
+Resumen del sábado 📊 2 de 3
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos.
+
+✅ Bengals 41, Colts 23 (Cincinnati 61%)
+❌ Commanders 17, Vikings 10 (Minnesota 57%)
+✅ Fulham 0, Brighton 4 (Brighton 59%)
+⚖️ Newcastle 1, Man City 2 (volado: 37% y 37%)
+
+• Esperábamos 1.8 aciertos con favorito; fueron 2. Error NFL de la noche: 0.238 (una moneda da 0.25). En Premier, 0.42 con 3 resultados (repartir parejo da 0.67).
+• Indianápolis perdió el balón 5 veces; Cincinnati, ninguna.
+• Washington volvió a ganar el duelo de pérdidas (0 contra 2). Un partido no cambia la prueba: ese margen casi no se repite de una mitad de temporada a otra (r = 0.16).
+• NFL 2026, siempre con datos previos: 129 de 196 y bien calibrados (p = 0.27). Cuando decimos 70% o más, gana el favorito 25 de 31 veces.
+
+¿Qué resultado del sábado te sorprendió más? 👇
+
+Probabilidades fijadas el 25 de diciembre, antes de los partidos. Método en la última lámina. Datos: nflverse (CC-BY 4.0), TUDN, theScore, Sports Mole.
+Análisis independiente, no afiliado a la NFL, la Premier League ni a los equipos. No es recomendación de apuesta.
+
+#NFL #PremierLeague #DatosDeportivos #xGol
