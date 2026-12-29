@@ -1,0 +1,20 @@
+Resumen del lunes 📊 1 de 1
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos.
+
+NFL
+✅ Giants 10, Lions 17 (Detroit 63%; 80%: 55–71)
+❌ Capturas de Detroit: 2 (esperábamos 3 a 4)
+
+• Error de la noche (Brier): 0.137. Una moneda da 0.25.
+• St. Brown estaba en duda y jugó: 104 yardas.
+• Nueva York no perdió el balón (Detroit perdió 2), pero solo sumó 10 puntos.
+• Las 2 capturas quedaron abajo de lo esperado; con nuestra tasa, 2 o menos pasaba 28% de las veces: cabe en el azar.
+• NFL 2026, siempre con datos previos: 137 de 206 y bien calibrados (p = 0.21). Cuando decimos 70% o más, gana el favorito 25 de 31 veces.
+
+¿Los Giants (8-6-1) llegan a playoffs o la regresión a la media ya los alcanzó? 👇
+
+Probabilidad fijada el 27 de diciembre, antes del partido. Método en la última lámina. Datos: nflverse (CC-BY 4.0).
+Análisis independiente, no afiliado a la NFL ni a los equipos. No es recomendación de apuesta.
+
+#NFL #Lions #Giants #DatosDeportivos #xGol
