@@ -1,0 +1,23 @@
+Resumen del martes 📊 1 de 2
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos.
+
+NBA
+✅ Bucks 104, Thunder 116 (Oklahoma City 73%; 80%: 64–81)
+
+Premier League
+❌ Hull 0, Leeds 5 (Hull 42%, empate 25%, Leeds 33%)
+❌ 5 goles (menos de 3: 47%)
+
+• Error del Thunder (Brier): 0.073. Una moneda da 0.25.
+• Gilgeous-Alexander volvió con 40 puntos (17 de 25). Milwaukee suma 11 derrotas seguidas (5-29).
+• En Hull no hubo mala suerte: Leeds tuvo 15 tiros por 2 y 2.3 goles esperados contra 0.2. Ganar por 5 o más, con nuestro modelo, pasaba 1 de cada 316 veces.
+• Leeds lleva 14 goles en contra en 18 partidos: su defensa ya parece real.
+• NBA 2026-27, siempre con datos previos: 56 de 93 y bien calibrados (p = 0.89). Cuando decimos 70% o más, gana el favorito 21 de 26 veces.
+
+¿Leeds ya es candidato a Europa o fue una noche perfecta? 👇
+
+Probabilidades fijadas el 28 y 29 de diciembre, antes de los partidos. Método en la última lámina. Datos: ESPN, AP, footballwebpages, theScore.
+Análisis independiente, no afiliado a la NBA, la Premier League ni a los equipos. No es recomendación de apuesta.
+
+#NBA #PremierLeague #Thunder #Leeds #DatosDeportivos #xGol
