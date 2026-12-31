@@ -1,0 +1,27 @@
+Resumen del miércoles 📊 4 de 6
+
+Antes de cada partido fijamos un número. Hoy lo comparamos con lo que pasó, ganemos o perdamos.
+
+Premier League
+✅ Fulham 1, Arsenal 2 (Arsenal 55%)
+✅ Man Utd 2, Sunderland 0 (Man Utd 41%)
+✅ Ipswich 0, Chelsea 4 (Chelsea 49%; 3 o más goles 54%)
+✅ Coventry 1, Brentford 3 (Brentford 60%)
+❌ Aston Villa 2, Liverpool 5 (Villa 45%, empate 25%, Liverpool 30%)
+
+NBA
+❌ Rockets 105, Warriors 106 (Houston 58%; 80%: 48–68)
+
+• Con nuestras probabilidades esperábamos 3.1 aciertos. Sacar 4 o más pasaba 37 de cada 100 veces: noche normal.
+• Error en Premier (Brier 3 vías): 0.44. Repartir parejo da 0.67.
+• Villa ganaba 2-0 al 26' y Mings se fue expulsado al 40'. Con uno más, Liverpool metió 5.
+• Houston, sin Durant y en segundo partido en dos noches, perdió por 1 y falló 9 tiros libres (18 de 27). Curry tampoco jugó.
+• Arsenal cierra 2026 con 41 puntos, 6 sobre Man City (dijimos ventaja de 4 o más: 63%).
+• NBA 2026-27, siempre con datos previos: 56 de 94, bien calibrados (p = 0.86).
+
+¿La roja explica el 2-5 o Liverpool ya venía mejor? 👇
+
+Probabilidades fijadas del 28 al 30 de diciembre, antes de los partidos. Método en la última lámina. Datos: Fox Sports, ESPN, theScore, ontourfootball, Archysport, Yardbarker.
+Análisis independiente, no afiliado a la NBA, la Premier League ni a los equipos. No es recomendación de apuesta.
+
+#PremierLeague #NBA #Liverpool #Arsenal #DatosDeportivos #xGol
